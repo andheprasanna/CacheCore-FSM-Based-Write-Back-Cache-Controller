@@ -471,6 +471,4 @@ B.Tech — Electronics and Communication Engineering
 Interests:
 VLSI | RTL Design | Verilog | Digital Design | Computer Architecture
 
----
 
-⭐ If you find this project useful, consider giving the repository a star!
